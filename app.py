@@ -1,4 +1,3 @@
-
 from flask import Flask, render_template
 from scraper import obtener_sueldoMinimo, obtener_dolar, obtener_combustibles, obtener_peajes, obtener_ui, obtener_supergas, obtener_inflacion, obtener_clima
 from datetime import date, datetime
