@@ -1,7 +1,10 @@
 import requests
 from bs4 import BeautifulSoup
 import re 
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
+fecha_hoy = datetime.now(ZoneInfo('America/Montevideo')).strftime('%Y-%m-%d')
 
 def obtener_sueldoMinimo():
     url = 'https://datosuruguay.com/sueldo-minimo'
