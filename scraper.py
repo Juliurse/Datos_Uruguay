@@ -1,9 +1,7 @@
 import requests
 from bs4 import BeautifulSoup
 import re 
-from datetime import date, datetime
 
-fecha_hoy = date.today().strftime('%Y-%m-%d')
 
 def obtener_sueldoMinimo():
     url = 'https://datosuruguay.com/sueldo-minimo'

@@ -1,13 +1,14 @@
 from flask import Flask, render_template
 from scraper import obtener_sueldoMinimo, obtener_dolar, obtener_combustibles, obtener_peajes, obtener_ui, obtener_supergas, obtener_inflacion, obtener_clima
-from datetime import date, datetime
+from datetime import datetime
+from zoneinfo import ZoneInfo
 
 # PAGINA WEB
 app = Flask(__name__)  
 @app.route("/")
 def inicio():
     datos = {
-        'fecha_hoy': date.today().strftime('%d/%m/%Y'),
+        'fecha_hoy': datetime.now(ZoneInfo('America/Montevideo')).strftime('%d/%m/%Y'),
         'sueldoMin': obtener_sueldoMinimo(),
         'dolar':  obtener_dolar(),
         'combustibles': obtener_combustibles(),
