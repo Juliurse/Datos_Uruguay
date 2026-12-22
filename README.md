@@ -10,6 +10,13 @@ peajes y clima.
 - Combina APIs (JSON) con scraping de páginas web (BeautifulSoup).
 - Muestra los precios en una pagina web minimalista con animaciones.
 
+## Demo en vivo
+
+👉 [Ver la página online](https://datos-uruguay.onrender.com/)
+
+> La primera vez que se abre puede tardar cerca de un minuto en cargar,
+> porque está en un plan gratuito que apaga el servidor cuando no hay visitas.
+
 ## Tecnologías
 
 Python, Flask, requests, BeautifulSoup, HTML y CSS.
