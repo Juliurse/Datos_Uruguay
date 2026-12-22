@@ -14,8 +14,7 @@ peajes y clima.
 
 👉 [Ver la página online](https://datos-uruguay.onrender.com/)
 
-> La primera vez que se abre puede tardar cerca de un minuto en cargar,
-> porque está en un plan gratuito que apaga el servidor cuando no hay visitas.
+> La primera vez que se abre puede tardar cerca de un minuto en cargar
 
 ## Tecnologías
 
